@@ -1,0 +1,16 @@
+{
+  "name": "hardhat-lab-complete",
+  "version": "1.0.0",
+  "private": true,
+  "devDependencies": {
+    "hardhat": "^2.18.0",
+    "@nomicfoundation/hardhat-toolbox": "^3.0.0",
+    "@nomicfoundation/hardhat-ignition-ethers": "^0.1.0"
+  },
+  "scripts": {
+    "compile": "npx hardhat compile",
+    "test": "npx hardhat test",
+    "node": "npx hardhat node",
+    "ignition-deploy": "npx hardhat ignition deploy ignition/modules/TokenDeploy.js --network localhost"
+  }
+}

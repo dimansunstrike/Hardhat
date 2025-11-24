@@ -1,0 +1,6 @@
+node_modules
+dist
+.env
+app/node_modules
+app/dist
+app/src/artifacts/build-info
